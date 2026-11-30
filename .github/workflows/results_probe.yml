@@ -2,7 +2,7 @@ name: Results probe (one-off)
 on:
   push:
     branches: [results-probe]
-    paths: ["probe/results.py", ".github/workflows/results_probe.yml"]
+    paths: ["probe/fd.py", ".github/workflows/results_probe.yml"]
 permissions:
   contents: write
 jobs:
@@ -10,7 +10,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: python3 probe/results.py
+      - run: python3 probe/fd.py
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
