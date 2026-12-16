@@ -3,7 +3,7 @@
 "id": "Arsenal|Aston Villa",
 "model": [
 2,
-0
+1
 ]
 },
 {
@@ -16,8 +16,8 @@
 {
 "id": "Arsenal|Brentford",
 "model": [
-1,
-0
+2,
+1
 ]
 },
 {
@@ -30,7 +30,7 @@
 {
 "id": "Arsenal|Crystal Palace",
 "model": [
-2,
+3,
 0
 ]
 },
@@ -86,7 +86,7 @@
 {
 "id": "Arsenal|Spurs",
 "model": [
-1,
+2,
 0
 ]
 },
@@ -107,8 +107,8 @@
 {
 "id": "Aston Villa|Brighton",
 "model": [
-0,
-1
+1,
+0
 ]
 },
 {
@@ -121,8 +121,8 @@
 {
 "id": "Aston Villa|Coventry City",
 "model": [
-2,
-1
+3,
+0
 ]
 },
 {
@@ -163,8 +163,8 @@
 {
 "id": "Aston Villa|Liverpool",
 "model": [
-1,
-2
+2,
+1
 ]
 },
 {
@@ -198,8 +198,8 @@
 {
 "id": "Bournemouth|Arsenal",
 "model": [
-0,
-1
+1,
+2
 ]
 },
 {
@@ -261,8 +261,8 @@
 {
 "id": "Bournemouth|Man City",
 "model": [
-0,
-1
+1,
+2
 ]
 },
 {
@@ -310,8 +310,8 @@
 {
 "id": "Brentford|Bournemouth",
 "model": [
-1,
-0
+2,
+1
 ]
 },
 {
@@ -401,8 +401,8 @@
 {
 "id": "Brighton|Chelsea",
 "model": [
-1,
-0
+2,
+1
 ]
 },
 {
@@ -429,7 +429,7 @@
 {
 "id": "Brighton|Hull City",
 "model": [
-2,
+1,
 0
 ]
 },
@@ -569,8 +569,8 @@
 {
 "id": "Chelsea|Newcastle",
 "model": [
-1,
-0
+2,
+1
 ]
 },
 {
@@ -583,8 +583,8 @@
 {
 "id": "Chelsea|Sunderland",
 "model": [
-1,
-0
+2,
+1
 ]
 },
 {
@@ -604,14 +604,14 @@
 {
 "id": "Coventry City|Bournemouth",
 "model": [
-0,
-1
+1,
+2
 ]
 },
 {
 "id": "Coventry City|Brentford",
 "model": [
-1,
+0,
 2
 ]
 },
@@ -653,7 +653,7 @@
 {
 "id": "Coventry City|Liverpool",
 "model": [
-1,
+0,
 2
 ]
 },
@@ -674,8 +674,8 @@
 {
 "id": "Coventry City|Nott'm Forest",
 "model": [
-0,
-1
+1,
+2
 ]
 },
 {
@@ -786,22 +786,22 @@
 {
 "id": "Everton|Arsenal",
 "model": [
-0,
-1
+1,
+2
 ]
 },
 {
 "id": "Everton|Aston Villa",
 "model": [
-2,
-1
+1,
+2
 ]
 },
 {
 "id": "Everton|Bournemouth",
 "model": [
-0,
-1
+1,
+2
 ]
 },
 {
@@ -863,8 +863,8 @@
 {
 "id": "Everton|Nott'm Forest",
 "model": [
-1,
-0
+2,
+1
 ]
 },
 {
@@ -891,8 +891,8 @@
 {
 "id": "Fulham|Aston Villa",
 "model": [
-2,
-1
+1,
+2
 ]
 },
 {
@@ -940,8 +940,8 @@
 {
 "id": "Fulham|Leeds",
 "model": [
-1,
-0
+0,
+1
 ]
 },
 {
@@ -954,8 +954,8 @@
 {
 "id": "Fulham|Man City",
 "model": [
-0,
-1
+1,
+2
 ]
 },
 {
@@ -989,8 +989,8 @@
 {
 "id": "Hull City|Bournemouth",
 "model": [
-0,
-1
+1,
+2
 ]
 },
 {
@@ -1010,8 +1010,8 @@
 {
 "id": "Hull City|Coventry City",
 "model": [
-1,
-0
+2,
+1
 ]
 },
 {
@@ -1045,7 +1045,7 @@
 {
 "id": "Hull City|Man City",
 "model": [
-0,
+1,
 2
 ]
 },
@@ -1094,7 +1094,7 @@
 {
 "id": "Ipswich Town|Brentford",
 "model": [
-1,
+0,
 2
 ]
 },
@@ -1129,8 +1129,8 @@
 {
 "id": "Ipswich Town|Everton",
 "model": [
-1,
-2
+0,
+1
 ]
 },
 {
@@ -1248,8 +1248,8 @@
 {
 "id": "Leeds|Liverpool",
 "model": [
-1,
-0
+0,
+1
 ]
 },
 {
@@ -1290,8 +1290,8 @@
 {
 "id": "Liverpool|Brentford",
 "model": [
-2,
-1
+1,
+0
 ]
 },
 {
@@ -1312,13 +1312,13 @@
 "id": "Liverpool|Crystal Palace",
 "model": [
 2,
-1
+0
 ]
 },
 {
 "id": "Liverpool|Everton",
 "model": [
-2,
+1,
 0
 ]
 },
@@ -1375,7 +1375,7 @@
 "id": "Man City|Arsenal",
 "model": [
 1,
-0
+2
 ]
 },
 {
@@ -1403,7 +1403,7 @@
 "id": "Man City|Crystal Palace",
 "model": [
 2,
-0
+1
 ]
 },
 {
@@ -1459,7 +1459,7 @@
 "id": "Man City|Nott'm Forest",
 "model": [
 2,
-0
+1
 ]
 },
 {
@@ -1493,8 +1493,8 @@
 {
 "id": "Man Utd|Chelsea",
 "model": [
-2,
-1
+1,
+2
 ]
 },
 {
@@ -1535,8 +1535,8 @@
 {
 "id": "Man Utd|Leeds",
 "model": [
-1,
-2
+0,
+1
 ]
 },
 {
@@ -1591,14 +1591,14 @@
 {
 "id": "Newcastle|Chelsea",
 "model": [
-1,
-0
+2,
+1
 ]
 },
 {
 "id": "Newcastle|Coventry City",
 "model": [
-1,
+2,
 0
 ]
 },
@@ -1626,8 +1626,8 @@
 {
 "id": "Newcastle|Leeds",
 "model": [
-0,
-1
+1,
+0
 ]
 },
 {
@@ -1668,22 +1668,22 @@
 {
 "id": "Nott'm Forest|Aston Villa",
 "model": [
-2,
-1
+1,
+2
 ]
 },
 {
 "id": "Nott'm Forest|Bournemouth",
 "model": [
-0,
+2,
 1
 ]
 },
 {
 "id": "Nott'm Forest|Brentford",
 "model": [
-0,
-1
+1,
+2
 ]
 },
 {
@@ -1710,8 +1710,8 @@
 {
 "id": "Nott'm Forest|Everton",
 "model": [
-1,
-0
+2,
+1
 ]
 },
 {
@@ -1773,22 +1773,22 @@
 {
 "id": "Spurs|Bournemouth",
 "model": [
-1,
-0
+0,
+1
 ]
 },
 {
 "id": "Spurs|Brentford",
 "model": [
-1,
-0
+0,
+1
 ]
 },
 {
 "id": "Spurs|Brighton",
 "model": [
-1,
-0
+0,
+1
 ]
 },
 {
@@ -1864,8 +1864,8 @@
 {
 "id": "Sunderland|Aston Villa",
 "model": [
-0,
-1
+1,
+2
 ]
 },
 {
@@ -1927,8 +1927,8 @@
 {
 "id": "Sunderland|Man City",
 "model": [
-0,
-1
+1,
+2
 ]
 },
 {
@@ -1941,8 +1941,8 @@
 {
 "id": "Sunderland|Newcastle",
 "model": [
-1,
-0
+0,
+1
 ]
 },
 {
